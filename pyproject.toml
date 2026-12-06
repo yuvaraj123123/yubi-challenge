@@ -1,0 +1,9 @@
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Streaming invariant verification for autonomous voice agents"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
