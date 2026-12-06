@@ -2,7 +2,8 @@
 **Candidate Name:** Vicharapu Yuvaraj
 **Institution & Roll Identifier:** Vellore Institute of Technology - Amaravati  |  23BCE8919
 **GitHub Repository Link:** https://github.com/yuvaraj123123/yubi-challenge.git
-**Target Commit Hash:** git add SUBMISSION.md
+**Target Commit Hash:** 0c74b308258a07f783191ec937a0012aede885f0
+
 
 ## 1. Problem Definition
 Autonomous collections voice agents make 100k calls/day. Humans can't listen to them. We need an auditor that continuously proves safety/policy **invariants** hold, catches violations in real time, and states its own error rates.
